@@ -1,0 +1,5 @@
+# Checksums of the UNCOMPRESSED chip_top.gds (enter these in the wafer.space form)
+MD5     81cb70bf1c20b52d36b37f2e9c717733
+SHA1    b890d7a00254807ef6fd9b4ea9cb33bf5933d2e6
+SHA256  ba6f29a534bbd7a6a2ccb7f7906c4d031bfa8439ff6c0381635bb646e39ae383
+# chip_top.gds.gz decompresses to the file above (verified: gunzip -c chip_top.gds.gz | sha256sum)
