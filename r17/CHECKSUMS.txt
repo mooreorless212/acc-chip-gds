@@ -1,0 +1,6 @@
+# Run r17. Checksums of the UNCOMPRESSED chip_top.gds (enter these in the wafer.space form)
+MD5     332828e19bc94f2306bb67668839b9e3
+SHA1    888069edb430248a73a3d2b1436f767f6fbad0c1
+SHA256  491c064f0db05b9a04d03b101c04d167d69bc53568664827da2e9b0dea704979
+# chip_top.gds.gz decompresses to the file above (verified: gunzip -c chip_top.gds.gz | sha256sum)
+# Size: 299548534 bytes uncompressed, 48392798 bytes gz
